@@ -4,6 +4,13 @@
 /node_modules
 /.pnp
 .pnp.js
+# backend (Node/Express)
+backend/node_modules/
+backend/.env
+backend/.env.local
+backend/npm-debug.log*
+backend/yarn-debug.log*
+backend/yarn-error.log*
 
 # testing
 /coverage
